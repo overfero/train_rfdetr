@@ -34,15 +34,15 @@ Format yang dipakai adalah format YOLO standar:
   persis dengan gambarnya (`gambar1.jpg` ↔ `gambar1.txt`), satu baris per
   bounding box: `class_id x_center y_center width height` (semua ternormalisasi 0–1).
 - `dataset/data.yaml` sudah berisi daftar 256 kelas yang dipakai — **jangan
-  diubah** kecuali dataset kalian memang memakai kelas yang berbeda.
+  diubah** kecuali dataset yang dipakai memang memiliki kelas yang berbeda.
 
 `train`, `val`, `test` di folder ini saat ini kosong (hanya ada `.gitkeep`).
 Isi ketiganya sebelum menjalankan training. Split `test` dipakai otomatis di
 akhir training karena `run_test=True`.
 
 Script akan membuat symlink dari `dataset/images|labels/<split>` ke struktur
-yang diharapkan rfdetr (`dataset_rfdetr/<split>/images|labels`), jadi kalian
-tidak perlu mengubah apa pun secara manual di sisi itu.
+yang diharapkan rfdetr (`dataset_rfdetr/<split>/images|labels`), jadi tidak
+perlu ada perubahan manual di sisi itu.
 
 ## Instalasi
 
@@ -54,7 +54,7 @@ source .venv/bin/activate       # Windows: .venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-Jika GPU/CUDA di environment kalian berbeda, sesuaikan versi `torch`/`torchvision`
+Jika GPU/CUDA di environment yang dipakai berbeda, sesuaikan versi `torch`/`torchvision`
 mengikuti instruksi resmi di https://pytorch.org/get-started/locally/, lalu
 `pip install rfdetr==1.8.3`.
 

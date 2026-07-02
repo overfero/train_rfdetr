@@ -1,0 +1,9 @@
+# Terverifikasi berjalan dengan kombinasi versi berikut (Python 3.12, CUDA 12.6).
+# Jika environment sudah punya torch/torchvision + CUDA terpasang, boleh skip 2 baris torch di bawah
+# dan install sisanya saja: pip install rfdetr==1.8.3
+
+--extra-index-url https://download.pytorch.org/whl/cu126
+torch==2.9.0+cu126
+torchvision==0.24.0+cu126
+
+rfdetr==1.8.3

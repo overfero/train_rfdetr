@@ -1,0 +1,16 @@
+# Dibuat otomatis oleh train_rfdetr_medium.py, tidak perlu ikut di-commit
+dataset_rfdetr/
+runs/
+
+# Isi dataset (gambar & label) tidak di-commit ke git, hanya struktur foldernya
+dataset/images/*
+!dataset/images/*/
+!dataset/images/*/.gitkeep
+dataset/labels/*
+!dataset/labels/*/
+!dataset/labels/*/.gitkeep
+
+# Python
+__pycache__/
+*.pyc
+.venv/
